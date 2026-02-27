@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/Seer365.QualifySurveyJs.UAT.Plugins
+/packages
+/Seer365.QualifySurveyJs.UAT.Plugins/bin/Debug
+/Seer365.QualifySurveyJs.UAT.Plugins/obj/Debug
